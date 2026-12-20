@@ -149,7 +149,7 @@ void setup() {
 }
 ```
 
-There are multiple pin modes besides OUTPUT, we just won't use them for this workshop. To learn more, check out [this link](https://www.arduino.cc/reference/en/language/functions/digital-io/pinmode/). 
+There are multiple pin modes besides OUTPUT, we just won't use them for this workshop. To learn more, check out [this link](https://docs.arduino.cc/language-reference/en/functions/digital-io/pinMode/). 
 
 Let's try making some basic sounds! In the `loop()` function, add the following and hit the **Start Simulation** button when done. You should hear one note being played repeatedly!
 
